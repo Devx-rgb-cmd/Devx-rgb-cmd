@@ -30,8 +30,11 @@ A game for Windows, $2.99. You are a robot vacuum: clean the house, then the cit
 
 ### More games for Windows
 
+Each one has a free demo on its page.
+
 | | |
 |---|---|
+| **[It Was Like That](https://y2k38z.itch.io/it-was-like-that)**, $1.99 | You are the cat. Knock everything off the shelves, then look innocent. |
 | **[Four Flashes](https://y2k38z.itch.io/four-flashes)**, $1.99 | You are stuck in a photo booth, and somebody else is in the pictures. |
 | **[Deep End](https://y2k38z.itch.io/deep-end)**, $1.99 | Clean a swimming pool at night. She only moves when you look away. |
 | **[Hollowtide](https://y2k38z.itch.io/hollowtide)**, $3.99 | The tide went out and left things behind. Hold the docks, wave after wave. |
