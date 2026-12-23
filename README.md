@@ -24,7 +24,7 @@ A plugin for Claude Code. It stops a push, a publish or a post when your private
 
 ### [Planet Vacuum](https://y2k38z.itch.io/planet-vacuum)
 
-A game for Windows, $2.99. You are a robot vacuum: clean the house, then the city, then the planet. **[See it on itch.io](https://y2k38z.itch.io/planet-vacuum)**
+A game for Windows, $2.99. You are a robot vacuum: clean the house, then the city, then the planet. **[See it on itch.io](https://y2k38z.itch.io/planet-vacuum)** or [watch the trailer](https://www.youtube.com/watch?v=T_NnIU8c4j0).
 
 [![A baby dinosaur in a crown riding a robot vacuum on top of a small planet](https://devx-rgb-cmd.github.io/img/planet-vacuum.jpg)](https://y2k38z.itch.io/planet-vacuum)
 
@@ -34,7 +34,7 @@ Each one has a free demo on its page.
 
 | | |
 |---|---|
-| **[It Was Like That](https://y2k38z.itch.io/it-was-like-that)**, $1.99 | You are the cat. Knock everything off the shelves, then look innocent. |
-| **[Four Flashes](https://y2k38z.itch.io/four-flashes)**, $1.99 | You are stuck in a photo booth, and somebody else is in the pictures. |
-| **[Deep End](https://y2k38z.itch.io/deep-end)**, $1.99 | Clean a swimming pool at night. She only moves when you look away. |
-| **[Hollowtide](https://y2k38z.itch.io/hollowtide)**, $3.99 | The tide went out and left things behind. Hold the docks, wave after wave. |
+| **[It Was Like That](https://y2k38z.itch.io/it-was-like-that)**, $1.99 | You are the cat. Knock everything off the shelves, then look innocent. [Trailer](https://www.youtube.com/watch?v=lByxTiilul8) |
+| **[Four Flashes](https://y2k38z.itch.io/four-flashes)**, $1.99 | You are stuck in a photo booth, and somebody else is in the pictures. [Trailer](https://www.youtube.com/watch?v=-CcEld8qPX4) |
+| **[Deep End](https://y2k38z.itch.io/deep-end)**, $1.99 | Clean a swimming pool at night. She only moves when you look away. [Trailer](https://www.youtube.com/watch?v=PqwCVTpIaoU) |
+| **[Hollowtide](https://y2k38z.itch.io/hollowtide)**, $3.99 | The tide went out and left things behind. Hold the docks, wave after wave. [Trailer](https://www.youtube.com/watch?v=IbObVBYuLNM) |
