@@ -12,7 +12,7 @@ Swaps the emails, names, keys and numbers in a screenshot for believable stand-i
 
 Drop in a video of yourself talking and get a finished Short back: pauses and ums cut, vertical, captioned. **[Try it in your browser](https://devx-rgb-cmd.github.io/cutjoy/)**
 
-[![A 29 second clip turned into an 11 second vertical video with captions](https://raw.githubusercontent.com/Devx-rgb-cmd/cutjoy/main/docs/demo.png)](https://devx-rgb-cmd.github.io/cutjoy/)
+[![A 29 second clip turned into an 11 second vertical video with captions](https://raw.githubusercontent.com/Devx-rgb-cmd/cutjoy/main/docs/demo.gif)](https://devx-rgb-cmd.github.io/cutjoy/)
 
 ### [Perch and Skimmer](https://github.com/Devx-rgb-cmd/perch)
 
