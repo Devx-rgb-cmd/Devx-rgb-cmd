@@ -12,7 +12,7 @@ Swaps the emails, names, keys and numbers in a screenshot for believable stand-i
 
 Drop in a video of yourself talking and get a finished Short back: pauses and ums cut, vertical, captioned. **[Try it in your browser](https://devx-rgb-cmd.github.io/cutjoy/)**
 
-[![A 29 second clip turned into an 11 second vertical video with captions](https://raw.githubusercontent.com/Devx-rgb-cmd/cutjoy/main/docs/demo.gif)](https://devx-rgb-cmd.github.io/cutjoy/)
+[![An 18 second recording turned into a 7 second vertical video with captions](https://raw.githubusercontent.com/Devx-rgb-cmd/cutjoy/main/docs/demo.gif)](https://devx-rgb-cmd.github.io/cutjoy/)
 
 ### [Perch and Skimmer](https://github.com/Devx-rgb-cmd/perch)
 
@@ -20,7 +20,7 @@ A web browser you can share with your AI, and a home screen that shows what it i
 
 ### [Last Look](https://github.com/Devx-rgb-cmd/last-look)
 
-A plugin for Claude Code. It stops a push, a publish or a post when your private words, your folder names or your keys are still in it.
+A plugin for Claude Code. Before Claude pushes or publishes, it checks for your private words, your home folder's name and common keys, and stops if it finds one. It only sees commands Claude runs.
 
 ### [Planet Vacuum](https://y2k38z.itch.io/planet-vacuum)
 
