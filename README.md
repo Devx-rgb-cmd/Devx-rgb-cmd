@@ -1,4 +1,4 @@
-![Bagmade Apps: free apps that keep your stuff yours](img/banner.png)
+![Bagmade Studios: indie games and free apps](img/banner.png)
 
 Small, free tools that do their work on your own computer. See them in action on [YouTube](https://www.youtube.com/@bagmadeapps) and [TikTok](https://www.tiktok.com/@bagmadeapps).
 
